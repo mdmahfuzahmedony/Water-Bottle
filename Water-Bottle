@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "name": "AquaMax Stainless Steel Bottle",
+    "brand": "AquaMax",
+    "capacity": "750ml",
+    "color": "Blue",
+    "price": 15.99,
+    "inStock": true,
+    "description": "Durable stainless steel water bottle that keeps drinks cold for 24 hours and hot for 12 hours.",
+    "image": "https://i.ibb.co/5k3b3fS/water-bottle.jpg"
+  },
+  {
+    "id": 2,
+    "name": "EcoSip Glass Bottle",
+    "brand": "EcoSip",
+    "capacity": "600ml",
+    "color": "Transparent",
+    "price": 12.49,
+    "inStock": true,
+    "description": "Eco-friendly glass bottle with protective silicone sleeve and leak-proof cap.",
+    "image": "https://i.ibb.co/0mDcQyR/glass-bottle.jpg"
+  },
+  {
+    "id": 3,
+    "name": "HydroPeak Sports Bottle",
+    "brand": "HydroPeak",
+    "capacity": "1000ml",
+    "color": "Black",
+    "price": 18.99,
+    "inStock": false,
+    "description": "Large BPA-free plastic sports bottle with flip-top lid, perfect for gym and outdoor use.",
+    "image": "https://i.ibb.co/Dk2bz0c/sports-bottle.jpg"
+  },
+  {
+    "id": 4,
+    "name": "ThermoSip Insulated Bottle",
+    "brand": "ThermoSip",
+    "capacity": "500ml",
+    "color": "Red",
+    "price": 20.0,
+    "inStock": true,
+    "description": "Insulated bottle with double-wall vacuum technology for maximum temperature retention.",
+    "image": "https://i.ibb.co/6NfQmZv/insulated-bottle.jpg"
+  },
+  {
+    "id": 5,
+    "name": "PureFlow Kids Bottle",
+    "brand": "PureFlow",
+    "capacity": "400ml",
+    "color": "Green",
+    "price": 9.99,
+    "inStock": true,
+    "description": "Lightweight and colorful water bottle designed for kids, made from safe BPA-free plastic.",
+    "image": "https://i.ibb.co/7gB1jZC/kids-bottle.jpg"
+  }
+]
